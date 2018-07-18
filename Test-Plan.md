@@ -1,0 +1,1 @@
+Refer to [TestPlan.md](https://github.com/Microsoft/vscode-java-debug/blob/master/TestPlan.md).
