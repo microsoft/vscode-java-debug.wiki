@@ -1,5 +1,5 @@
 # Prerequisite
-`java.autobuild.enabled` user setting not disabled.
+`java.autobuild.enabled` user setting is not disabled.
 
 # Limitation
 There are some scenarios that Hot Code Replace cannot work. 
