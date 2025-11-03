@@ -1,6 +1,7 @@
 # Java No-Config Debug
 
 This feature enables configuration-less debugging for Java applications, similar to the JavaScript Debug Terminal in VS Code.
+![noconfigdebug](https://github.com/user-attachments/assets/71db3f6f-c611-4beb-9c15-728bd6f388bc)
 
 ## How It Works
 
